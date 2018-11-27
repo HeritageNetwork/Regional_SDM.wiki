@@ -8,7 +8,7 @@ The following customizations are needed for running these SDM scripts on this pr
 
 * Change the temp file location for RStudio because C: is too small
   1. create a file called ".Renviron"
-  1. include in this file this line "TMPDIR = "E:/mobi_repo_tgh/rasTmp""
+  1. include in this file this line "TMPDIR = "E:/mytempfilepath""
   1. Place this file in "C:\Users\yournamehere\Documents\R"
 
 * Set PATH environments for MikTex and OSGeo4
