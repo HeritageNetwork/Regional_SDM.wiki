@@ -6,7 +6,7 @@ Typical software installations that these scripts depend on:
 * RStudio
   * https://www.rstudio.com/
 * git
- * https://gitforwindows.org/
+  * https://gitforwindows.org/
 * MiKTeX
   * https://miktex.org/
 * GDAL
