@@ -7,13 +7,13 @@ The following customizations are needed for running these SDM scripts on this pr
   1. Exit
 
 * Change the temp file location for RStudio because C: is too small
-  1. create a file called ".Renviron"
-  1. include in this file this line "TMPDIR = "E:/mytempfilepath""
-  1. Place this file in "C:\Users\yournamehere\Documents\R"
+  1. create a file called `.Renviron`
+  1. include in this file this line `TMPDIR = "E:/mytempfilepath"`
+  1. Place this file in `C:\Users\yournamehere\Documents\R`
 
 * Set PATH environments for MikTex and OSGeo4
   1. click search/magnifier in lower left corner
-  1. type "PATH" (no quotes) in the window
+  1. type `PATH` in the window
   1. select "Edit Environment Variables for your account"  (might have to click on gear to make it appear)
   1. in upper window, select the line with "Path" on the left, choose "Edit..."
   1. Add "C:\OSGeo4W64\bin"  and "C:\Program Files\MiKTeX 2.9\miktex\bin\x64", separated by a semi-colon ";"
