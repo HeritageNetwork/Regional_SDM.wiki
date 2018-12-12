@@ -24,6 +24,7 @@ The following customizations are needed for running these SDM scripts on this pr
   1. the full set of rasters (env vars) are stored here: N:\terrestrialEnvVars
   1. open a windows command windows (type `cmd` in search window)
   1. navigate to the raster folder in your repo (Regional_SDM\_data\env_vars\raster)
-  1. create a hard link (junction) to the envvar folder, name it `ras` with `mklink /J ras N:\terrestrialEnvVars`
+  1. create a hard link (junction) to the envvar folder, name it `ras` with the command
+    * `mklink /J ras N:\terrestrialEnvVars`
   1. it should report "Junction created for ras <<==>> N:\TerrestrialEnvVars"
   1. now in script `0_user_run_SDM.R`, set `loc_envVars = here("_data","env_vars","raster", "ras")`
