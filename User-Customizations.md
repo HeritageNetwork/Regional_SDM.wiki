@@ -6,16 +6,16 @@ The following customizations are needed for running these SDM scripts on this pr
   1. Choose settings, choose "Always install missing packages on-the-fly"
   1. Exit
 
-* Also set the raster temp file location
-  1. create a file called `.Rprofile`
-  1. add these two lines
-    * `dir.create("D:/R_tmp", showWarnings = F)`
-    * `options(rasterTmpDir="D:/R_tmp")`
-  1. Place this file in `C:\Users\yournamehere\Documents` (at the same level as the `R` folder)
-
 * Change the temp file location for RStudio because C: is too small
   1. create a file called `.Renviron`
   1. include in this file this line `TMPDIR = "D:/R_tmp"`
+  1. Place this file in `C:\Users\yournamehere\Documents` (at the same level as the `R` folder)
+
+* Also set the raster temp file location
+  1. create a file called `.Rprofile`
+  1. add these two lines
+      * `dir.create("D:/R_tmp", showWarnings = F)`
+      * `options(rasterTmpDir="D:/R_tmp")`
   1. Place this file in `C:\Users\yournamehere\Documents` (at the same level as the `R` folder)
 
 * Set PATH environments for MikTex and OSGeo4
