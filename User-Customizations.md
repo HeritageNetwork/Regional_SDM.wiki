@@ -35,3 +35,8 @@ The following customizations are needed for running these SDM scripts on this pr
       * `mklink /J ras N:\terrestrialEnvVars`
   1. it should report "Junction created for ras <<==>> N:\TerrestrialEnvVars"
   1. now in script `0_user_run_SDM.R`, set `loc_envVars = here("_data","env_vars","raster", "ras")`
+
+* Change the Windows %Temp% directory
+  1. click the search magnifier lens in lower left corner and search for "path"
+  1. choose "Edit Environment variables for your account" (note, do not choose "Edit the system environment variables" as this needs admin permissions)
+  1. Look in the System Variables box at the bottom of the Environment Variables window. Scroll down to the `TEMP` and `TMP` variables are both set to "D:\Pro_GP_Scratch"
