@@ -40,3 +40,10 @@ The following customizations are needed for running these SDM scripts on this pr
   1. click the search magnifier lens in lower left corner and search for "path"
   1. choose "Edit Environment variables for your account" (note, do not choose "Edit the system environment variables" as this needs admin permissions)
   1. Look in the System Variables box at the bottom of the Environment Variables window. Scroll down to the `TEMP` and `TMP` variables are both set to "D:\Pro_GP_Scratch"
+
+* Set up a connection to the Access tracking database in R (_this is also documented at N:\tracking_database\how_to_connect_to_tracking_DB_inR.r_)
+  1. First, make sure you have the most recent version copied to N:/tracking_database and renamed to  MoBI_Tracking_currentVersion.accdb
+  1. Second, set up an ODBC connection. You only need to do this once, if you continue to connect to the db with the same name
+     1. click magnifier (search) in lower left, type "ODBC" in search window, open "ODBC Data Sources (64 bit)"
+     1. On User DSN tab, choose "Add", then choose  "Microsoft Access Driver (*.mdb,*.accdb)", click on Finish
+     1. In Data Source Name, put "mobi_spp_tracking", then select  the DB using the Select button. "OK", then close out.
