@@ -47,3 +47,9 @@ The following customizations are needed for running these SDM scripts on this pr
      1. click magnifier (search) in lower left, type "ODBC" in search window, open "ODBC Data Sources (64 bit)"
      1. On User DSN tab, choose "Add", then choose  "Microsoft Access Driver (*.mdb,*.accdb)", click on Finish
      1. In Data Source Name, put "mobi_spp_tracking", then select  the DB using the Select button. "OK", then close out.
+
+* Set up git, as described here
+  1. https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup mainly these two
+    * git config --global user.name
+    * git config --global user.email
+    
