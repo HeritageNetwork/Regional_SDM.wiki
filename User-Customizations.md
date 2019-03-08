@@ -11,11 +11,12 @@ The following customizations are needed for running these SDM scripts on this pr
   1. include in this file this line `TMPDIR = "D:/R_tmp"`
   1. Place this file in `C:\Users\yournamehere\Documents` (at the same level as the `R` folder)
 
-* Also set the raster temp file location
+* Also set the raster temp file location and the CRAN snapshot date
   1. create a file called `.Rprofile`
-  1. add these two lines
+  1. add these three lines
       * `dir.create("D:/R_tmp", showWarnings = F)`
       * `options(rasterTmpDir="D:/R_tmp")`
+      * `options(repos = c(CRAN = "https://mran.revolutionanalytics.com/snapshot/2019-02-01"))`
   1. Place this file in `C:\Users\yournamehere\Documents` (at the same level as the `R` folder)
 
 * Set PATH environments for MikTex and OSGeo4
