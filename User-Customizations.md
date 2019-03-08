@@ -14,9 +14,11 @@ The following customizations are needed for running these SDM scripts on this pr
 * Also set the raster temp file location and the CRAN snapshot date
   1. create a file called `.Rprofile`
   1. add these three lines
-      * `dir.create("D:/R_tmp", showWarnings = F)`
-      * `options(rasterTmpDir="D:/R_tmp")`
-      * `options(repos = c(CRAN = "https://mran.revolutionanalytics.com/snapshot/2019-02-01"))`
+```
+      dir.create("D:/R_tmp", showWarnings = F)
+      options(rasterTmpDir="D:/R_tmp")
+      options(repos = c(CRAN = "https://mran.revolutionanalytics.com/snapshot/2019-02-01"))
+```
   1. Place this file in `C:\Users\yournamehere\Documents` (at the same level as the `R` folder)
 
 * Set PATH environments for MikTex and OSGeo4
@@ -51,6 +53,6 @@ The following customizations are needed for running these SDM scripts on this pr
 
 * Set up git, as described here
   1. https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup mainly these two
-    * git config --global user.name
-    * git config --global user.email
+    * `git config --global user.name`
+    * `git config --global user.email`
     
