@@ -1,4 +1,4 @@
-The following customizations are needed for running these SDM scripts on this projects server. They may also be useful for others:
+The following customizations are needed for running these SDM scripts on this project's server. They may also be useful for others:
 
 * Change a default setting in MikTex so that packages are installed automatically
   1. open MiKTeX console
@@ -27,7 +27,7 @@ The following customizations are needed for running these SDM scripts on this pr
   1. OK, OK
   1. Close everything, log out of mobiprep, log back in.
 
-* Set a link to env vars so you don't have space hogging duplicate copies in _data 
+* Set a link to env vars so you don't have space-hogging duplicate copies in _data 
   1. the full set of rasters (env vars) are stored here: N:\terrestrialEnvVars
   1. open a windows command windows (type `cmd` in search window)
   1. navigate to the raster folder in your repo (Regional_SDM\_data\env_vars\raster)
