@@ -11,4 +11,5 @@ Typical software installations that these scripts depend on:
   * https://miktex.org/
 * GDAL
   * https://trac.osgeo.org/osgeo4w/
-
+* Access Database Engine (if MS Access isn't installed)
+  * https://www.microsoft.com/en-us/download/details.aspx?id=54920
