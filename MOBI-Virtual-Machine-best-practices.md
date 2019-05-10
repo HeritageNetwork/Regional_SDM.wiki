@@ -11,3 +11,5 @@ For lack of a better place, here's a list of best practices for users on Mobi01.
     * C:\Users\<username>\AppData\Local\Esri\Local Caches
     * Obviously do it when don’t have any ESRI products running!
 3. Log out from the MOBI VM, instead of disconnecting, when done, if you aren't continuing processes while disconnected. 
+
+4. Only work on one instance of the Virtual Machine per user account. Check the Task Manager Window to ensure you haven't accidentally logged in to the machine twice, and close the duplicate connection if needed.
