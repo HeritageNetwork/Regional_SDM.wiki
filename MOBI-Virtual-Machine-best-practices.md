@@ -7,8 +7,8 @@ For lack of a better place, here's a list of best practices for users on Mobi01.
 
 2. Again, because C: fills up with all our use, periodically clean out these two folders:
 
-    * C:\Users\\<username>\AppData\Local\Esri\LocalWorker
-    * C:\Users\\<username>\AppData\Local\Esri\Local Caches
+    * C:/Users/\<username>/AppData/Local/Esri/LocalWorker
+    * C:/Users/\<username>/AppData/Local/Esri/Local Caches
     * Obviously do it when you don’t have any ESRI products running!
 3. Log out from the MOBI VM, instead of disconnecting, when done, if you aren't continuing processes while disconnected. 
 
