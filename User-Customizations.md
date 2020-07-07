@@ -37,6 +37,7 @@ The following customizations are needed for running these SDM scripts on this pr
       * `mklink /J ras G:\terrestrialEnvVars_30m_masked`
   1. it should report "Junction created for ras <<==>> G:\terrestrialEnvVars_30m_masked"
   1. now in script `0_user_run_SDM.R`, set `loc_envVars = here("_data","env_vars","raster", "ras")`
+  1. (if, at some time you want to remove this link, use 'rmdir ras' in cmd window. It won't delete the destination files, only the link)
 
 * Change the Windows %Temp% directory for ArcGIS to use (_some tools may be ignoring geoprocessing environment settings_)
   1. click the search magnifier lens in lower left corner and search for "path"
