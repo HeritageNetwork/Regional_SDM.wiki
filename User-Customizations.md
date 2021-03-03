@@ -32,7 +32,7 @@ The following customizations are needed for running these SDM scripts on this pr
 * Set a link to env vars so you don't have space-hogging duplicate copies in _data 
   1. the full set of rasters (env vars) are stored here: `G:\terrestrialEnvVars_30m_masked`
   1. open a windows command windows (type `cmd` in search window)
-  1. navigate to the raster folder in your repo (Regional_SDM\_data\env_vars\raster). Hint: typing drive-letter-plus-colon alone at the command line without "cd" (like this >`f:`) changes drives in this windows command prompt environment. 
+  1. navigate to the raster folder in your repo (Regional_SDM\\_data\env_vars\raster). Hint: typing drive-letter-plus-colon alone at the command line without "cd" (like this >`f:`) changes drives in this windows command prompt environment. 
   1. create a hard link (junction) to the envvar folder, name it `ras` with the command
       * `mklink /J ras G:\terrestrialEnvVars_30m_masked`
   1. it should report "Junction created for ras <<==>> G:\terrestrialEnvVars_30m_masked"
