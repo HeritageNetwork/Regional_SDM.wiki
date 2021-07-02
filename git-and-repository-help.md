@@ -106,26 +106,16 @@ Here's a diagram of that workflow
 ![simplifield workflow](https://github.com/tghoward/images_test/blob/main/git_workflow_simple.png)
 
 Here are the commands. 
-  1. Make your edit. Here, I'll add a package to the `pkg.check.r` script. 
+  1. Make your edit. Here, I'll add a package to the `pkg_check.R` script. 
   2. Commit your change. This is easier in RStudio, but showing here using command line. 
     - The command is `git commit -m "update required packages"`. All commits require a message; I've added it here in-line for simplicity. 
     - You first add the change `git add helper/pkg_check.R`, then commit it. 
 ![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)
   3. Using command line, push your change up to your repo on github
     - the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing. 
-    - when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on. 
-```
-$ git push origin terrestrial
-Enumerating objects: 7, done.
-Counting objects: 100% (7/7), done.
-Delta compression using up to 64 threads
-Compressing objects: 100% (4/4), done.
-Writing objects: 100% (4/4), 366 bytes | 366.00 KiB/s, done.
-Total 4 (delta 3), reused 0 (delta 0)
-remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
-To https://github.com/empetrum/Regional_SDM.git
-   57072ee..c24a44f  terrestrial -> terrestrial
-```
+    - when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.  
+![git push](https://github.com/tghoward/images_test/blob/main/git_push.png)
+
 
 
  
