@@ -40,8 +40,11 @@ Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
 $ git remote add upstream https://github.com/HeritageNetwork/Regional_SDM
 ```
   - make sure you have your user name and email set up in git, as described (last bullet) here (https://github.com/HeritageNetwork/Regional_SDM/wiki/User-Customizations)
-  - Passwords and credentials are crazy with many solutions. You might have something working already, but here we'll stick with http, so, add https credential checking with this:
-  - `git config --global credential.usehttppath true`
+  - Passwords and credentials are crazy. This seems like the new way when using HTTPS. 
+  - create a personal access token, as described here: 
+    https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token#creating-a-token
+  - copy and save that token (temporarily if you want), in a text file on your workstation. 
+  - apply this setting `git config --global credential.usehttppath true` (allows a credential window popup)
 
 
 </details>
@@ -110,8 +113,21 @@ Here are the commands.
 ![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)
   3. Using command line, push your change up to your repo on github
     - the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing. 
-emp
-  2. You can commit your changes either in RStudio or by command line. When in RStudio, it is pretty straightforward. Just make sure you only apply the change you want to push up in your commit
+    - when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on. 
+```
+$ git push origin terrestrial
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 64 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 366 bytes | 366.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/empetrum/Regional_SDM.git
+   57072ee..c24a44f  terrestrial -> terrestrial
+```
+
+
  
 ![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
 
