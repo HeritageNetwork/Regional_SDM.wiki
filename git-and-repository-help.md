@@ -3,8 +3,9 @@
 [Helpful git commands](#helpful-git-commands)
 [A simplified git workflow](#simplified-workflow)
 
+## Get the repository
 <details>
-  <summary>## Get the repository</summary>
+  <summary>expand</summary>
 
 ## To create a new instance of the repository so you can start modeling:
 ### 1. fork the repository
@@ -44,6 +45,8 @@ $ git remote add upstream https://github.com/HeritageNetwork/Regional_SDM
 </details>
 
 ## Helpful git commands
+<details>
+  <summary>expand</summary>
   - `git checkout <branch>` gets your files set up for a specific branch. 
 ```
 Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
@@ -78,9 +81,22 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (fetch)
 upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
 
 ```
+</details>
 
 ## Simplified workflow
+<details>
+  <summary>expand</summary>
 
+
+</details>
+
+
+## Our workflow
+<details>
+  <summary>expand</summary>
+
+
+</details>
 
 
 
