@@ -4,6 +4,9 @@
 
 
 ## Get the repository
+<details>
+  <summary>Click to expand!</summary>
+
 ## To create a new instance of the repository so you can start modeling:
 ### 1. fork the repository
   - If you don't have one already, create a github account (here: https://github.com), log in. 
