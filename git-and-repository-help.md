@@ -35,4 +35,22 @@
 </details>
 
 ## Helpful git commands
-this is a test
+- `git status` tells you where you are and what's going on
+```
+Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (terrestrial)
+$ git status
+On branch terrestrial
+Your branch is up to date with 'origin/terrestrial'.
+
+nothing to commit, working tree clean
+```
+  - `git branch`  tells you what branches are in your repo
+```
+Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (terrestrial)
+$ git branch
+  main
+* terrestrial
+```
+
+
+
