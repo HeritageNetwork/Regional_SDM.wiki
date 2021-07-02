@@ -35,7 +35,15 @@
 </details>
 
 ## Helpful git commands
-- `git status` tells you where you are and what's going on
+  - `git checkout <branch>` gets your files set up for a specific branch. 
+```
+Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
+$ git checkout terrestrial
+Switched to a new branch 'terrestrial'
+Branch 'terrestrial' set up to track remote branch 'terrestrial' from 'origin'.
+```
+
+  - `git status` tells you where you are and what's going on
 ```
 Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (terrestrial)
 $ git status
@@ -51,6 +59,15 @@ $ git branch
   main
 * terrestrial
 ```
+  - `git remote -v`  tells you what remotes you have set up
+```
+Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (terrestrial)
+$ git remote -v
+origin  https://github.com/empetrum/Regional_SDM.git (fetch)
+origin  https://github.com/empetrum/Regional_SDM.git (push)
+```
+
+
 
 
 
