@@ -32,6 +32,7 @@
   - Now you've got a full copy of the repo, in a folder named 'Regional_SDM' on your workstation. 
   - Type `cd Regional_SDM` to "change directory" into the repository folder. 
 
+</details>
 
 ## Helpful git commands
 this is a test
