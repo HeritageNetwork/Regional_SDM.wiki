@@ -40,6 +40,8 @@ Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
 $ git remote add upstream https://github.com/HeritageNetwork/Regional_SDM
 ```
   - make sure you have your user name and email set up in git, as described (last bullet) here (https://github.com/HeritageNetwork/Regional_SDM/wiki/User-Customizations)
+  - Passwords and credentials are crazy with many solutions. You might have something working already, but here we'll stick with http, so, add https credential checking with this:
+  - `git config --global credential.usehttppath true`
 
 
 </details>
@@ -89,7 +91,28 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
   <summary>expand</summary>
 
 ### big picture: make a change, push it to your repo, PR it to HeritageNetwork repo
+The idea here is that if you make a change (step 1.) you want to be applied to the main repository, follow these steps:
+  2. commit the change
+  3. push that commit up to your own repo
+  4. submit a pull request (PR) on the main repo
+  4b. an owner 'accepts' the changes and completes the pull
+  5. you then pull the updated version of the repo back to your local repository.
 
+Here's a diagram of that workflow
+
+![simplifield workflow example](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
+
+Here are the commands. 
+  1. Make your edit. Here, I'll add a package to the `pkg.check.r` script. 
+  2. Commit your change. This is easier in RStudio, but showing here using command line. 
+    - The command is `git commit -m "update required packages"`. All commits require a message; I've added it here in-line for simplicity. 
+    - You first add the change `git add helper/pkg_check.R`, then commit it. 
+![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)
+  3. Using command line, push your change up to your repo on github
+    - the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing. 
+emp
+  2. You can commit your changes either in RStudio or by command line. When in RStudio, it is pretty straightforward. Just make sure you only apply the change you want to push up in your commit
+ 
 ![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
 
 </details>
