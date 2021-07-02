@@ -5,7 +5,7 @@
 
 ![image showing repo fork](https://github.com/tghoward/images_test/blob/main/emptrum_RegionalSDM_fork.png)
 
-  - Here, at your copy of the repo on github, click the https://github.com/tghoward/images_test/blob/main/downloadCodeButton.png button. 
+  - Here, at your copy of the repo on github, click the ![Code](https://github.com/tghoward/images_test/blob/main/downloadCodeButton.png) button. 
 
 ### 2. clone your fork on the VM
 - 
