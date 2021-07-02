@@ -47,6 +47,7 @@ $ git remote add upstream https://github.com/HeritageNetwork/Regional_SDM
 ## Helpful git commands
 <details>
   <summary>expand</summary>
+
   - `git checkout <branch>` gets your files set up for a specific branch. 
 ```
 Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
@@ -87,6 +88,7 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
 <details>
   <summary>expand</summary>
 
+### big picture: make a change, push it to your repo, PR it to HeritageNetwork repo
 
 </details>
 
