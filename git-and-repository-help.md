@@ -11,11 +11,13 @@
 
 ### 2. clone your fork on the VM
   - On the computer (or virtual machine) where you'll be doing the modeling, navigate, using Windows Explorer, to the location where you want the new copy of the repository
-- Right-click inside the right panel of Windows Explorer, choose ![Git Bash Here](https://github.com/tghoward/images_test/blob/main/gitBashHere.png). If this option isn't available, install git, see https://github.com/HeritageNetwork/Regional_SDM/wiki/Software
-- now use the HTTPS path you saved (above) to get a copy (clone) of your repository, preface it with `git clone` like this:
-```
-git clone https://github.com/empetrum/Regional_SDM.git
-```
-  - it should behave like this:
+  - Right-click inside the right panel of Windows Explorer, choose ![Git Bash Here](https://github.com/tghoward/images_test/blob/main/gitBashHere.png). If this option isn't available, install git, see https://github.com/HeritageNetwork/Regional_SDM/wiki/Software
+  - now use the HTTPS path you saved (above) to get a copy (clone) of your repository, preface it with `git clone` like this:
+  ```
+  git clone https://github.com/empetrum/Regional_SDM.git
+  ```
+  - it should look like this:
+
 ![git clone command and results](https://github.com/tghoward/images_test/blob/main/git_clone.png)
+
 
