@@ -100,7 +100,7 @@ The idea here is that if you make a change (step 1.) you want to be applied to t
 
 Here's a diagram of that workflow
 
-![simplifield workflow example](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
+![simplifield workflow](https://github.com/tghoward/images_test/blob/main/git_workflow_simple.png)
 
 Here are the commands. 
   1. Make your edit. Here, I'll add a package to the `pkg.check.r` script. 
