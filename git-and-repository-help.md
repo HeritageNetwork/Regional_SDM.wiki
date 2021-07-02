@@ -21,3 +21,4 @@
 ![git clone command and results](https://github.com/tghoward/images_test/blob/main/git_clone.png)
 
   - Now you've got a full copy of the repo, in a folder named 'Regional_SDM' on your workstation. 
+  - Type `cd Regional_SDM` to "change directory" into the repository folder. 
