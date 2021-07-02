@@ -108,15 +108,18 @@ Here's a diagram of that workflow
 Here are the commands. 
   1. Make your edit. Here, I'll add a package to the `pkg_check.R` script. 
   2. Commit your change. This is easier in RStudio, but showing here using command line. 
-    - The command is `git commit -m "update required packages"`. All commits require a message; I've added it here in-line for simplicity. 
-    - You first add the change `git add helper/pkg_check.R`, then commit it. 
+    * The command is `git commit -m "update required packages"`. All commits require a message; I've added it here in-line for simplicity.  
+    * You first add the change `git add helper/pkg_check.R`, then commit it.  
 ![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)
-  3. Using command line, push your change up to your repo on github
-    - the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing. 
-    - when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.  
+  3. Using command line, push your change up to your repo on github  
+    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing.  
+    * when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.  
 ![git push](https://github.com/tghoward/images_test/blob/main/git_push.png)
-
-
+  4. Now go up to your repo on github, you'll likely see a message like this: 
+![recent push notification](https://github.com/tghoward/images_test/blob/main/recent_push_notification.png)
+    * click `Compare & pull request`, then make sure the repos and branches are lined up like this, with the HeritageNetwork repo on the left and your repo on the right, and both of them are noting the correct branch. Add a title and comment on your changes.  
+![create pull request](https://github.com/tghoward/images_test/blob/main/Pull_request.png)  
+    * After filling this out, click the green button: ![pull request button](https://github.com/tghoward/images_test/blob/main/pull_request_button.png)
 
  
 ![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
