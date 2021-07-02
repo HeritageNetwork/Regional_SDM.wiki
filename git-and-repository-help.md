@@ -1,11 +1,10 @@
 ##### Table of Contents  
 [Get copy of repository](#get-the-repository)  
 [Helpful git commands](#helpful-git-commands)
+[A simplified git workflow](#simplified-workflow)
 
-
-## Get the repository
 <details>
-  <summary>Click to expand!</summary>
+  <summary>## Get the repository</summary>
 
 ## To create a new instance of the repository so you can start modeling:
 ### 1. fork the repository
@@ -31,6 +30,16 @@
 
   - Now you've got a full copy of the repo, in a folder named 'Regional_SDM' on your workstation. 
   - Type `cd Regional_SDM` to "change directory" into the repository folder. 
+
+### 3. Add some git settings
+  - add the HeritageNetwork version of the repo as another "remote"
+  - `git remote add upstream https://github.com/HeritageNetwork/Regional_SDM`
+```
+Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
+$ git remote add upstream https://github.com/HeritageNetwork/Regional_SDM
+```
+  - make sure you have your user name and email set up in git, as described (last bullet) here (https://github.com/HeritageNetwork/Regional_SDM/wiki/User-Customizations)
+
 
 </details>
 
@@ -59,13 +68,18 @@ $ git branch
   main
 * terrestrial
 ```
-  - `git remote -v`  tells you what remotes you have set up
+  - `git remote -v`  tells you what remotes you have set up. If you don't see the upstream branch, add it as described in #3 in the section above
 ```
 Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (terrestrial)
 $ git remote -v
 origin  https://github.com/empetrum/Regional_SDM.git (fetch)
 origin  https://github.com/empetrum/Regional_SDM.git (push)
+upstream        https://github.com/HeritageNetwork/Regional_SDM (fetch)
+upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
+
 ```
+
+## Simplified workflow
 
 
 
