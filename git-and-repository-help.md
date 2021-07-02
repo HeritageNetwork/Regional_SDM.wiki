@@ -1,4 +1,10 @@
-# To create a new instance of the repository so you can start modeling:
+##### Table of Contents  
+[Get copy of repository](#get-the-repository)  
+[Helpful git commands](#helpful-git-commands)
+
+
+#Get the repository
+## To create a new instance of the repository so you can start modeling:
 ### 1. fork the repository
   - If you don't have one already, create a github account (here: https://github.com), log in. 
     - examples here will show username: `empetrum`
@@ -22,3 +28,7 @@
 
   - Now you've got a full copy of the repo, in a folder named 'Regional_SDM' on your workstation. 
   - Type `cd Regional_SDM` to "change directory" into the repository folder. 
+
+
+#Helpful git commands
+this is a test
