@@ -1,7 +1,7 @@
 ##### Table of Contents  
 [Get copy of repository](#get-the-repository)  
-[Helpful git commands](#helpful-git-commands)
-[A simplified git workflow](#simplified-workflow)
+[Helpful git commands](#helpful-git-commands)  
+[A simplified PR workflow](#simplified-pr-workflow)  
 
 ## Get the repository
 <details>
@@ -84,7 +84,7 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
 ```
 </details>
 
-## Simplified workflow
+## Simplified PR workflow
 <details>
   <summary>expand</summary>
 
@@ -96,7 +96,7 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
 ## Our workflow
 <details>
   <summary>expand</summary>
-
+![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
 
 </details>
 
