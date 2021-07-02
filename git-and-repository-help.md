@@ -90,13 +90,15 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
 
 ### big picture: make a change, push it to your repo, PR it to HeritageNetwork repo
 
+![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
+
 </details>
 
 
 ## Our workflow
 <details>
   <summary>expand</summary>
-![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
+
 
 </details>
 
