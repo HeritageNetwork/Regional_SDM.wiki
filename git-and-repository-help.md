@@ -1,10 +1,11 @@
 To create a new instance of the repository so you can start modeling:
-1. If you don't have one already, create a github account, log in. (examples here will show username: `empetrum`)
-2. Navigate back to https://github.com/HeritageNetwork/Regional_SDM, choose `Fork` (button near upper-right). A fork is created in your user space:
+### 1. fork the repository
+  - If you don't have one already, create a github account (here: https://github.com), log in. (examples here will show username: `empetrum`)
+  - Navigate back to https://github.com/HeritageNetwork/Regional_SDM, choose `Fork` (button near upper-right). A fork is created in your user space and you'll see something like this in the upper left of the page when you are on the fork:
 
 ![image showing repo fork](https://github.com/tghoward/images_test/blob/main/emptrum_RegionalSDM_fork.png)
 
-
-
-- Navigate, using Windows Explorer, to the location on the VM where you want the new copy of the repository
+### 2. clone your fork on the VM
+  - On the computer (or virtual machine) where you'll be doing the modeling, navigate, using Windows Explorer, to the location where you want the new copy of the repository
 - Right-click 
+
