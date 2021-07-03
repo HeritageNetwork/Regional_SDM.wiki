@@ -108,23 +108,24 @@ Here are the commands.
 1. Make your edit. Here, I'll add a package to the `pkg_check.R` script. 
 1. Commit your change. This is easier in RStudio, but showing here using command line. 
     * The command is `git commit -m "update required packages"`. All commits require a message; I've added it here in-line for simplicity.  
-    * You first add the change `git add helper/pkg_check.R`, then commit it. (git has autocomplete, so you can actually type "git add h<tab>/p<tab>")
+    * You first add the change `git add helper/pkg_check.R`, then commit it.\
+      (git has autocomplete, so you can actually type `git add h<tab>p<tab>`)\
 ![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)
-1. Using command line, push your change up to your repo on github  
-    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing.  
-    * when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.  
+1. Using command line, push your change up to your repo on github\ 
+    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing.\ 
+    * when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.\
 ![git push](https://github.com/tghoward/images_test/blob/main/git_push.png)
-1. Now go up to your repo on github, you'll likely see a message like this: 
+1. Now go up to your repo on github, you'll likely see a message like this:\
 ![recent push notification](https://github.com/tghoward/images_test/blob/main/recent_push_notification.png)
-    * click `Compare & pull request`, then make sure the repos and branches are lined up like this, with the HeritageNetwork repo on the left and your repo on the right, and both of them are noting the correct branch. Add a title and comment on your changes.  
+    * click `Compare & pull request`, then make sure the repos and branches are lined up like this, with the HeritageNetwork repo on the left and your repo on the right, and both of them are noting the correct branch. Add a title and comment on your changes.\ 
 ![create pull request](https://github.com/tghoward/images_test/blob/main/Pull_request.png)  
     * After filling this out, click the green button: ![pull request button](https://github.com/tghoward/images_test/blob/main/pull_request_button.png)
     * I (and other owners, I think) get a message, we check it out, "approve" it, perhaps have a dialogue, then complete the pull request. 
-1. Because the pull is a commit, your local repo is out of sync with the HeritageNetwork repo, so, finally, pull down the current state of the repo to sync up. The command is `git pull upstream terrestrial`
-![git pull upstream](https://github.com/tghoward/images_test/blob/main/git_pull_upstream.png)
+1. Because the pull is a commit, your local repo is out of sync with the HeritageNetwork repo, so, finally, pull down the current state of the repo to sync up. The command is `git pull upstream terrestrial`\
+![git pull upstream](https://github.com/tghoward/images_test/blob/main/git_pull_upstream.png)\
 1. Full loop complete!
 
-This is how github diagrams the same workflow (at the repo on github, choose Insights -> Network). The straight yellow line is the terrestrial branch. Another user (Patrick) pulled the current version to his branch (arrow up to blue line), he then made some edits and submitted them back to the terrestrial branch, where they were merged back in (blue arrow down to yellow line). 
+This is how github diagrams the same workflow (at the repo on github, choose Insights -> Network). The straight yellow line is the terrestrial branch. Another user (Patrick) pulled the current version to his branch (arrow up to blue line), he then made some edits and submitted them back to the terrestrial branch, where they were merged back in (blue arrow down to yellow line). \
 ![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
 
 The problem with a direct application of this workflow to our needs is that we also make changes to the code that we *do not* want pushed up to the HeritageNetwork repository. That adds extra complexity and requires us to step up to a whole new level.
@@ -135,6 +136,8 @@ The problem with a direct application of this workflow to our needs is that we a
 ## Our workflow
 <details>
   <summary>expand</summary>
+
+
 
 
 </details>
