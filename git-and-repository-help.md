@@ -153,7 +153,7 @@ Diagramming it:
 
 Commands in detail:
 1.  For completeness, I'll first make a new branch to keep my project-only modifications in, named `myProj`.\
-to do that, use `git checkout -b myProj`. See here for more https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging.\
+to do that, use `git checkout -b myProj`. See here for more https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging. \
 ![git checkout new branch](https://github.com/tghoward/images_test/blob/main/git_checkout_b.png)\
 1.  This branch has changes (to script 0, for exammple), that you don't want sent up to the main repo. Commit your changes separately so that the script 0 changes are in one commit (or more) and the change you want is in another commit. Here's an example for doing just that:
     - `git status` to see that two files are changed
