@@ -213,4 +213,10 @@ In more detail:
     * delete myProjOld `git -d myProjOld`\
 ![git move and merge](https://github.com/tghoward/images_test/blob/main/git_move_and_merge.png)  
 
+Here's a schematic of this last method. This method might make the most sense when a bit update needs to be applied. 
+
+![git merge into new base](https://github.com/tghoward/images_test/blob/main/git_merge_into_new_base.png)
+
 </details>
+
+Finally, remember that googling `git` commands can be very helpful - I usually find the stackOverflow sites the most helpful. Also the Pro-Git book is fully online and it and the git documentation are also excellent. https://git-scm.com/book/en/v2 . 
