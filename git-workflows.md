@@ -2,6 +2,7 @@
 [Get copy of repository](#get-the-repository)  
 [Helpful git commands](#helpful-git-commands)  
 [A simplified PR workflow](#simplified-pr-workflow)  
+[A PR workflow that maintains local edits](#pr-workflow-to-maintain-local-edits)  
 
 ## Get the repository
 <details>
@@ -132,8 +133,7 @@ The problem with a direct application of this workflow to our needs is that we a
 
 </details>
 
-
-## More complex workflow
+## PR workflow to maintain local edits
 <details>
   <summary>expand</summary>
 
