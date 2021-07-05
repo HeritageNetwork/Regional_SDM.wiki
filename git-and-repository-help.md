@@ -155,25 +155,33 @@ Commands in detail:
 1.  For completeness, I'll first make a new branch to keep my project-only modifications in, named `myProj`.\
 to do that, use `git checkout -b myProj`. See here for more https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging.\
 ![git checkout new branch](https://github.com/tghoward/images_test/blob/main/git_checkout_b.png)\
-This branch has changes (to script 0, for exammple), that you don't want sent up to the main repo. Commit your changes separately so that the script 0 changes are in one commit (or more) and the change you want is in another commit. Here's an example for doing just that:
+1.  This branch has changes (to script 0, for exammple), that you don't want sent up to the main repo. Commit your changes separately so that the script 0 changes are in one commit (or more) and the change you want is in another commit. Here's an example for doing just that:
     - `git status` to see that two files are changed
     - `git add` and `git commit` to commit the project-specific tweaks
     - `git add` and `git commit` to commit the fix we want pushed up to the main repo
 ![git commit proj and package changes](https://github.com/tghoward/images_test/blob/main/git_commit_proj_and_package_changes.png)
 1.   You need the commit ID for the one you want to push up to the main repo.\
-    - Use `git log` for that, and then copy the commit ID (copy-paste is funny in command-line windows)
-    - `q` at the `:` to quit the git log promp
-    - then switch to the terrestrial branch `git checkout terrestrial` 
+    - Use `git log` for that, and then copy the commit ID (copy-paste is funny in command-line windows)\
+    - `q` at the `:` to quit the git log promp\
+    - then switch to the terrestrial branch `git checkout terrestrial`\
     - `git cherry-pick` to get pull in the commit.\
 ![git log](https://github.com/tghoward/images_test/blob/main/git_log.png)\
 ![git cherry-pick from myProj](https://github.com/tghoward/images_test/blob/main/git_cherrypick_from_myproj.png)\
 1.   Now follow the same workflow as above, `git push` to your repo online, do a pull request to the main repo. 
+1.   Submit a PR to the main repo
+1.   Pull the newly updated repository down to your terrestrial branch
 1.   I'll cover getting changes back into your project branch in the next section. 
-
-
 
 </details>
 
+## Getting updated versions of repository to your project branch without losing your work!
+<details>
+  <summary>expand</summary>
+There are many options, here are a few:
+1. `git cherry-pick` the commits 
+1. `git merge` the changes.
+1. `git stash` then `git merge` then `git stash pop`
+1. Rename your project branch, make a new branch from terrestrial, apply your custom changes onto this new branch. 
 
 
-
+</details>
