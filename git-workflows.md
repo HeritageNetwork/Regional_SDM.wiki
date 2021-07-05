@@ -189,32 +189,28 @@ There are many options, here are a few:
 Rename your project branch, make a new branch from terrestrial, apply your custom changes onto this new branch. 
 
 In more detail:
-1.   `git cherry-pick` the commit.
-    - if there are only a few commits you want to get, this might be simplest. 
-    - from the terrestrial branch, use `git log` to see the commit ID values. Then `q` to quit from the log prompt.
-    - The commit IDs are now on screen so you can switch to your branch and copy-paste in each commit after a 'git cherry-pick`
-1.   `git merge` the changes. 
-    - Any file where there are changes on both branches will ask require you to edit those files and accept the changes from the branch you want. 
-    - Simply edit the file, accepting the text from your branch. More details here: https://git-scm.com/docs/git-merge#_how_conflicts_are_presented. 
+1.   `git cherry-pick` the commit.\
+    - if there are only a few commits you want to get, this might be simplest.\
+    - from the terrestrial branch, use `git log` to see the commit ID values. Then `q` to quit from the log prompt.\
+    - The commit IDs are now on screen so you can switch to your branch and copy-paste in each commit after a 'git cherry-pick`\
+1.   `git merge` the changes.\
+    - Any file where there are changes on both branches will ask require you to edit those files and accept the changes from the branch you want.\
+    - Simply edit the file, accepting the text from your branch. More details here: https://git-scm.com/docs/git-merge#_how_conflicts_are_presented. \
     - After fixing those conflicts, finish the merge. Example commands:\
 ![git merge into my proj](https://github.com/tghoward/images_test/blob/main/git_merge_into_myProj.png)\
 1.   `git stash` then `git merge` then `git stash pop`\
-    - Another way to deal with this is to not commit the changes you want to keep local. This can get confusing and possibly more difficult to track, but git has a way of "stashing" your changes that you don't want to commit and then giving you the opportunity to get them back later. 
-    - More here: https://github.com/tghoward/images_test/blob/main/git_merge_into_myProj.png. Probably the most straightforward way to do this is:
-    - `git stash`. Saves all your current changes in a special place. Allows you to leave the branch and do other things. 
-    - `git merge terrestrial`. Bring in the current state of the terrestrial branch.
+    - Another way to deal with this is to not commit the changes you want to keep local. This can get confusing and possibly more difficult to track, but git has a way of "stashing" your changes that you don't want to commit and then giving you the opportunity to get them back later.\
+    - More here: https://github.com/tghoward/images_test/blob/main/git_merge_into_myProj.png. Probably the most straightforward way to do this is:\
+    - `git stash`. Saves all your current changes in a special place. Allows you to leave the branch and do other things.\
+    - `git merge terrestrial`. Bring in the current state of the terrestrial branch.\
     - `git stash pop`. Apply the stashed changes back on to your branch. Also remove these changes from the stash "place". This is a merge, so if there are conflicts, it will let you know and mark them.\
 ![git stash example](https://github.com/tghoward/images_test/blob/main/git_stash.png)\
-1.    Merge your custom changes into a new copy of the terrestrial branch.
-    - The idea here is that you want to make absolutely sure all your changes are saved and applied on top of the scripts in the main repo. 
-    - rename your current custom branch so you can keep using the same name `git branch -m myProj myProjOld`
-    - make a new branch of the most recent version of terrestrial `git checkout -b myProj` (when in terrestrial)
-    - merge in myProjOld `git merge myProjOld`
-    - delete myProjOld `git -d myProjOld`
-![git move and merge](https://github.com/tghoward/images_test/blob/main/git_move_and_merge.png)
-
-
-
-
+1.    Merge your custom changes into a new copy of the terrestrial branch.\
+    - The idea here is that you want to make absolutely sure all your changes are saved and applied on top of the scripts in the main repo.\
+    - rename your current custom branch so you can keep using the same name `git branch -m myProj myProjOld`\
+    - make a new branch of the most recent version of terrestrial `git checkout -b myProj` (when in terrestrial)\
+    - merge in myProjOld `git merge myProjOld`\
+    - delete myProjOld `git -d myProjOld`\
+![git move and merge](https://github.com/tghoward/images_test/blob/main/git_move_and_merge.png) \
 
 </details>
