@@ -93,8 +93,8 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
 <details>
   <summary>expand</summary>
 
-### big picture: make a change, push it to your repo, PR it to HeritageNetwork repo
-The idea here is that if you make a change (step 1.) you want to be applied to the main repository, follow these steps:
+### Overview: make a change, push it to your repo, PR it to HeritageNetwork repo
+If you make a change you want to be applied to the main repository (step 1.), follow these steps:
 1.   commit the change
 1.   push that commit up to your own repo
 1.   submit a pull request (PR) on the main repo. An owner 'accepts' the changes and completes the pull
@@ -102,7 +102,7 @@ The idea here is that if you make a change (step 1.) you want to be applied to t
 
 Here's a diagram of that workflow
 
-![simplifield workflow](https://github.com/tghoward/images_test/blob/main/git_workflow_simple.png)
+![simplifield workflow (powerpoint)](https://github.com/tghoward/images_test/blob/main/workflow_simplified.png)
 
 Here are the commands. 
 1. Make your edit. Here, I'll add a package to the `pkg_check.R` script. 
@@ -112,12 +112,12 @@ Here are the commands.
       (git has autocomplete, so you can actually type `git add h<tab>p<tab>`)\
 ![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)
 1. Using command line, push your change up to your repo on github\ 
-    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing.\ 
+    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing.\
     * when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.\
 ![git push](https://github.com/tghoward/images_test/blob/main/git_push.png)
 1. Now go up to your repo on github, you'll likely see a message like this:\
 ![recent push notification](https://github.com/tghoward/images_test/blob/main/recent_push_notification.png)
-    * click `Compare & pull request`, then make sure the repos and branches are lined up like this, with the HeritageNetwork repo on the left and your repo on the right, and both of them are noting the correct branch. Add a title and comment on your changes.\ 
+    * click `Compare & pull request`, then make sure the repos and branches are lined up like this, with the HeritageNetwork repo on the left and your repo on the right, and both of them are noting the correct branch. Add a title and comment on your changes.\
 ![create pull request](https://github.com/tghoward/images_test/blob/main/Pull_request.png)  
     * After filling this out, click the green button: ![pull request button](https://github.com/tghoward/images_test/blob/main/pull_request_button.png)
     * I (and other owners, I think) get a message, we check it out, "approve" it, perhaps have a dialogue, then complete the pull request. 
@@ -125,7 +125,7 @@ Here are the commands.
 ![git pull upstream](https://github.com/tghoward/images_test/blob/main/git_pull_upstream.png)\
 1. Full loop complete!
 
-This is how github diagrams the same workflow (at the repo on github, choose Insights -> Network). The straight yellow line is the terrestrial branch. Another user (Patrick) pulled the current version to his branch (arrow up to blue line), he then made some edits and submitted them back to the terrestrial branch, where they were merged back in (blue arrow down to yellow line). \
+This is how github diagrams the same workflow (at the repo on github, choose Insights -> Network). The straight yellow line is the terrestrial branch. Another user (Patrick) pulled the current version to his branch (arrow up to blue line), he then made some edits and submitted them back to the terrestrial branch, where they were merged back in (blue arrow down to yellow line).\
 ![simplifield workflow schema](https://github.com/tghoward/images_test/blob/main/simplified_workflow.png)
 
 The problem with a direct application of this workflow to our needs is that we also make changes to the code that we *do not* want pushed up to the HeritageNetwork repository. That adds extra complexity and requires us to step up to a whole new level.
@@ -133,10 +133,25 @@ The problem with a direct application of this workflow to our needs is that we a
 </details>
 
 
-## Our workflow
+## More complex workflow
 <details>
   <summary>expand</summary>
 
+How to maintain our custom changes we *don't* want to be pushed up to the Heritage Network repository?
+
+### Overview: maintain a custom branch, make a change, cherry pick that change to your local copy of terrestrial, push it to your repo, PR it to HeritageNetwork repo, as follows:
+
+1.   make a change in 'myProjectRepo'
+1.   commit the change
+1.   cherry-pick that commit to your local terrestrial branch
+1.   push that commit up to your own repo
+1.   submit a pull request (PR) on the main repo. An owner 'accepts' the changes and completes the pull
+1.   you then pull the updated version of the repo back to your local repository.
+
+Diagramming it: 
+![complex workflow (powerpoint)](https://github.com/tghoward/images_test/blob/main/git_workflow_complex.png)
+
+Commands in detail:
 
 
 
