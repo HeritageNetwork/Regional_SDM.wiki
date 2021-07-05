@@ -192,7 +192,7 @@ In more detail:
 1.   `git cherry-pick` the commit.\
     * if there are only a few commits you want to get, this might be simplest.\
     * from the terrestrial branch, use `git log` to see the commit ID values. Then `q` to quit from the log prompt.\
-    * The commit IDs are now on screen so you can switch to your branch and copy-paste in each commit after a 'git cherry-pick`\
+    * The commit IDs are now on screen so you can switch to your branch and copy-paste in each commit after a `git cherry-pick` \
 1.   `git merge` the changes.\
     * Any file where there are changes on both branches will ask require you to edit those files and accept the changes from the branch you want.\
     * Simply edit the file, accepting the text from your branch. More details here: https://git-scm.com/docs/git-merge#_how_conflicts_are_presented. \
