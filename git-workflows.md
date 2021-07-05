@@ -1,8 +1,11 @@
+All of the discussion here applies to the `main`, `aquatic`, and `terrestrial` branches. `terrestrial` is used in the examples, but the other branches can be applied interchangeably. 
+
 ##### Table of Contents  
 [Get copy of repository](#get-the-repository)  
 [Helpful git commands](#helpful-git-commands)  
 [A simplified PR workflow](#simplified-pr-workflow)  
 [A PR workflow that maintains local edits](#pr-workflow-to-maintain-local-edits)  
+[Ways to update without losing your work](#update-from-main-repository-without-losing-your-work)
 
 ## Get the repository
 <details>
@@ -174,7 +177,7 @@ to do that, use `git checkout -b myProj`. See here for more https://git-scm.com/
 
 </details>
 
-## Getting updated versions of repository to your project branch without losing your work!
+## Update from main repository without losing your work
 <details>
   <summary>expand</summary>
 
