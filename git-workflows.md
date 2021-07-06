@@ -106,7 +106,7 @@ If you make a change you want to be applied to the main repository (step 1.), fo
 
 Here's a diagram of that workflow
 
-![simplifield workflow (powerpoint)](https://github.com/tghoward/images_test/blob/main/workflow_simplified.png)  
+![simplified workflow](https://github.com/tghoward/images_test/blob/main/git_workflow_simplified.png)  
 
 Here are the commands. 
 1. Make your edit. Here, I'll add a package to the `pkg_check.R` script. 
