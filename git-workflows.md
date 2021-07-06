@@ -57,7 +57,7 @@ $ git remote add upstream https://github.com/HeritageNetwork/Regional_SDM
 <details>
   <summary>expand</summary>
 
-  - `git checkout <branch>` gets your files set up for a specific branch. 
+  - `git checkout <branch>` aligns your files to a specific branch. 
 ```
 Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
 $ git checkout terrestrial
@@ -74,7 +74,7 @@ Your branch is up to date with 'origin/terrestrial'.
 
 nothing to commit, working tree clean
 ```
-  - `git branch`  tells you what branches are in your repo
+  - `git branch`  tells you what branches are in your repo. The star "*" shows what branch is checked out.
 ```
 Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (terrestrial)
 $ git branch
@@ -115,8 +115,8 @@ Here are the commands.
     * You first add the change `git add helper/pkg_check.R`, then commit it.\
       (git has autocomplete, so you can actually type `git add h<tab>p<tab>`)\
 ![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)  
-1. Using command line, push your change up to your repo on github\ 
-    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing.\
+1. Using command line, push your change up to your repo on github\
+    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing. Warning: use the *full* specification, not the shorthand "git push" because you have multiple remotes and you don't know where the unattributed push will go!\
     * when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.\
 ![git push](https://github.com/tghoward/images_test/blob/main/git_push.png)  
 1. Now go up to your repo on github, you'll likely see a message like this:\
