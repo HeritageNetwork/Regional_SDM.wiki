@@ -116,7 +116,7 @@ Here are the commands.
       (git has autocomplete, so you can actually type `git add h<tab>p<tab>`)\
 ![git commit example](https://github.com/tghoward/images_test/blob/main/git_commit.png)  
 1. Using command line, push your change up to your repo on github\
-    * the command is `git push origin terrestrial` "origin" the your remote repo, "terrestrial" is the branch you are pushing. Warning: use the *full* specification, not the shorthand "git push" because you have multiple remotes and you don't know where the unattributed push will go!\
+    * the command is `git push origin terrestrial` "origin" is your remote repo, "terrestrial" is the branch you are pushing. Warning: use the *full* specification, not the shorthand "git push" because you have multiple remotes and you don't know where the unattributed push will go!\
     * when asked for a password, enter your *Personal Access Token*. It should save it and you should be good from now on.\
 ![git push](https://github.com/tghoward/images_test/blob/main/git_push.png)  
 1. Now go up to your repo on github, you'll likely see a message like this:\
@@ -170,7 +170,7 @@ to do that, use `git checkout -b myProj`. See here for more https://git-scm.com/
     * `git cherry-pick` to get pull in the commit.\
 ![git log](https://github.com/tghoward/images_test/blob/main/git_log.png)  
 ![git cherry-pick from myProj](https://github.com/tghoward/images_test/blob/main/git_cherrypick_from_myproj.png)  
-1.   Now follow the same workflow as above, `git push` to your repo online, do a pull request to the main repo. 
+1.   Now follow the same workflow as above, `git push` to your repo online. Again, use the full specification: `git push origin terrestrial`. 
 1.   Submit a PR to the main repo
 1.   Pull the newly updated repository down to your terrestrial branch
 1.   I'll cover getting changes back into your project branch in the next section. 
