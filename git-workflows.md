@@ -213,7 +213,7 @@ In more detail:
     * delete myProjOld `git -d myProjOld`\
 ![git move and merge](https://github.com/tghoward/images_test/blob/main/git_move_and_merge.png)  
 
-Here's a schematic of this last method. This method might make the most sense when a bit update needs to be applied. 
+Here's a schematic of this last method. This method might make the most sense when a big update needs to be applied. 
 
 ![git merge into new base](https://github.com/tghoward/images_test/blob/main/git_merge_into_new_base.png)
 
