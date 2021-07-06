@@ -91,7 +91,7 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (fetch)
 upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
 
 ```
-  - `git log` shows you the last few commits on the branch you are working. It also gives you another prompt `:` which is confusing. At this prompt, if you hit the space bar, the log will advance a page; Enter will advance one line. To quit this prompt, type `q`. This bug may have been fixed, but if you accidentally type something else (such as ctrl-c) and return to the git prompt, but then you can't see your typing, type `reset` press enter and you should be back in order (https://stackoverflow.com/a/43267044/435082). 
+  - `git log` shows you the last few commits on the branch you are working. It also gives you another prompt `:` which is confusing. At this prompt, if you hit the space bar, the log will advance a page; Enter will advance one line. To quit this prompt, type `q`. This bug may have been fixed, but if you accidentally type something else (such as ctrl-c) and return to the git prompt, but then you can't see your typing, type `reset` press enter and you should be back in order (https://stackoverflow.com/a/43267044/435082  and  https://stackoverflow.com/questions/44281617/git-text-invisible). 
 
 </details>
 
