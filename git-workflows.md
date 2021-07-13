@@ -102,7 +102,8 @@ upstream        https://github.com/HeritageNetwork/Regional_SDM (push)
   <summary>expand</summary>
 
 ### Overview: make a change, push it to your repo, PR it to HeritageNetwork repo
-If you make a change you want to be applied to the main repository (step 1.), follow these steps:
+If you make a change you want to be applied to the main repository, follow these steps:  
+1.   make the edit
 1.   commit the change
 1.   push that commit up to your own repo
 1.   submit a pull request (PR) on the main repo. An owner 'accepts' the changes and completes the pull
