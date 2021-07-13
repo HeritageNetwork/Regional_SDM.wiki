@@ -37,7 +37,7 @@ All of the discussion here applies to the `main`, `aquatic`, and `terrestrial` b
   - Type `cd Regional_SDM` to "change directory" into the repository folder. 
 
 ### 3. Add some git settings
-  - add the HeritageNetwork version of the repo as another "remote"
+  - add the HeritageNetwork version of the repo as another "remote", call it `upstream`.
   - `git remote add upstream https://github.com/HeritageNetwork/Regional_SDM`
 ```
 Tim_Howard@MoBI01 MINGW64 /g/Users/tim_howard/Regional_SDM (main)
