@@ -49,6 +49,8 @@ $ git remote add upstream https://github.com/HeritageNetwork/Regional_SDM
     https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token#creating-a-token
   - copy and save that token (temporarily if you want), in a text file on your workstation. 
   - apply this setting `git config --global credential.usehttppath true` (allows a credential window popup)
+  - caching your credentials might help (https://docs.github.com/en/get-started/getting-started-with-git/caching-your-github-credentials-in-git)
+  - `git config --global credential.helper wincred`
 
 
 </details>
